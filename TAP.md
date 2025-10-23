@@ -40,3 +40,10 @@ Demora na entrega do projeto, projeto entregue com pressa faltando elementos cru
 **Prevenções**
 Estratégias para com que a conclusão do projeto não aconteça de maneira sobrecarregada sendo dividida em partes aceitáveis, seleção de trabalhos com base no requisito de escolha de trabalho realizado com o melhor resultado, Suporte e auxilio necessário em situações de escolha de deploy. 
 
+# 5. Custos
+Salário de um Desenvolvedor Front End Junior: R$3.000
+Custo da hora do dev front junior: R$27,00
+Quantia de tempo para realizar o projeto: 5 horas
+Custo do projeto: R$136,00
+
+
