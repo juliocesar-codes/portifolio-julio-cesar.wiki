@@ -3,10 +3,10 @@
 # 1. Justificativa e Objetivos
 
 ## 1.1 Justificativa do projeto
-O projeto do portfolio é necessário pois consigo mostrar minhas habilidades desenvolvidas em todo o período de aprendizado e criação de projetos. 
+Demonstrar minhas habilidades em front-end para obter oportunidades de trabalho em 3 meses.
 
 ## 1.2 Objetivo do projeto
-Concluir a criação do portfólio online para implementar no currículo.
+Concluir a criação do portfólio online e apresentar a 10 recrutadores em 3 meses.
 
 # 2.Escopo do Projeto
 **Descrição geral:**
@@ -30,5 +30,13 @@ Eu mesmo e a professora do curso.
 O próprio gerente do projeto será eu, isso quer dizer que eu tomarei decisões sobre o projeto.
 
 # 4. Riscos
+
+**Riscos**
 Falta de tempo, dificuldade em selecionar os trabalhos, problemas com o deploy do website.
+
+**Impactos**
+Demora na entrega do projeto, projeto entregue com pressa faltando elementos cruciais, feedback negativo em relação com o trabalho realizado.
+
+**Prevenções**
+Estratégias para com que a conclusão do projeto não aconteça de maneira sobrecarregada sendo dividida em partes aceitáveis, seleção de trabalhos com base no requisito de escolha de trabalho realizado com o melhor resultado, Suporte e auxilio necessário em situações de escolha de deploy. 
 
