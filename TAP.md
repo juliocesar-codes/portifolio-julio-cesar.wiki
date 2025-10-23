@@ -24,7 +24,7 @@ Deve ser responsivo, ter um design limpo e profissional, e incluir links para pr
 
 ## 3. Partes Interessadas e Responsabilidades
 **Partes interessadas:**
-Eu mesmo e o avaliador do curso.
+Eu mesmo e a professora do curso.
 
 **Gerente de projeto:**
 O próprio gerente do projeto será eu, isso quer dizer que eu tomarei decisões sobre o projeto.
